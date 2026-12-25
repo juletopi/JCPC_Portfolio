@@ -25,14 +25,14 @@
 }
 
 .btn-pixel {
-    --bs-btn-hover-color: #111;
+    --bs-btn-hover-color: #fff;
     --bs-btn-hover-bg: var(--accent);
     --bs-btn-hover-border-color: #fff;
-    --bs-btn-active-color: #111;
+    --bs-btn-active-color: #fff;
     --bs-btn-active-bg: var(--accent);
     --bs-btn-active-border-color: #fff;
     background-color: var(--accent);
-    color: #111;
+    color: #fff;
     border: 3px solid #fff;
     box-shadow: 3px 3px 0px var(--shadow);
     text-transform: uppercase;
@@ -44,6 +44,6 @@
 .btn-pixel:hover {
     transform: translate(2px, 2px);
     box-shadow: 1px 1px 0px var(--shadow);
-    color: #111;
+    color: #fff;
 }
 
