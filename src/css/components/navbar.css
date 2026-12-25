@@ -1,21 +1,16 @@
 :root {
-    --nav-progress-width: min(24rem, calc(100vw - 9.75rem));
+    --nav-progress-width: min(19rem, calc(100vw - 8.5rem));
 }
 
 html {
     scroll-behavior: smooth;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
+    scroll-padding-top: 80px;
 }
 
 .nav-progress {
     position: fixed;
     top: 1rem;
-    right: calc(1rem + 56px + 0.75rem);
+    right: calc(1rem + 44px + 0.75rem);
     z-index: 1045;
     width: var(--nav-progress-width);
     max-width: var(--nav-progress-width);
@@ -25,29 +20,35 @@ html {
 .nav-progress__frame {
     pointer-events: auto;
     background: rgba(25, 22, 37, 0.94);
-    border: 4px solid rgb(219, 192, 255);
-    box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.5);
-    padding: 0.5rem 0.65rem;
+    border: 3px solid rgb(219, 192, 255);
+    box-shadow: 3px 3px 0 var(--shadow);
+    padding: 0.4rem 0.5rem;
     color: var(--text-color);
     transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease, border-color 0.3s ease;
 }
 
 .nav-progress__frame:hover {
     transform: translate(2px, 2px);
-    box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.5);
+    box-shadow: 1px 1px 0 var(--shadow);
 }
 
 .nav-progress__status {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    text-align: left;
     display: flex;
     align-items: center;
-    gap: 0.6rem;
+    gap: 0.5rem;
     min-width: 0;
 }
 
 .nav-progress__level {
-    width: 2.2rem;
-    height: 2.2rem;
-    flex: 0 0 2.2rem;
+    width: 1.8rem;
+    height: 1.8rem;
+    flex: 0 0 1.8rem;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -58,7 +59,7 @@ html {
 }
 
 .nav-progress__level-number {
-    font-size: 1.08rem;
+    font-size: 0.95rem;
     line-height: 1;
     margin-top: 0;
 }
@@ -81,7 +82,7 @@ html {
 }
 
 .nav-progress__headline {
-    font-size: 1.12rem;
+    font-size: 1rem;
     line-height: 1;
     letter-spacing: 0.05em;
     color: var(--text-color);
@@ -90,7 +91,7 @@ html {
 .nav-progress__bar {
     position: relative;
     width: 100%;
-    height: 0.56rem;
+    height: 0.45rem;
     margin-top: 0;
     background: rgba(255, 255, 255, 0.05);
     border: 2px solid rgba(219, 192, 255, 0.7);
@@ -130,7 +131,7 @@ html {
 .nav-progress__links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
+    gap: 0.35rem;
     margin-top: 0;
 }
 
@@ -139,14 +140,14 @@ html {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 0.32rem 0.65rem;
+    padding: 0.28rem 0.45rem;
     border: 2px solid rgba(219, 192, 255, 0.72);
     background: rgba(255, 255, 255, 0.03);
     color: var(--text-color);
     text-decoration: none;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    font-size: 0.84rem;
+    font-size: 0.8rem;
     line-height: 1;
     transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
@@ -162,7 +163,7 @@ html {
 }
 
 .nav-progress__external {
-    margin-top: 0.65rem;
+    margin-top: 0.4rem;
     width: 100%;
     color: #ffcf66;
     border-color: rgba(255, 207, 102, 0.7);
@@ -178,7 +179,6 @@ html {
 [data-bs-theme="light"] .nav-progress__frame {
     background: rgba(230, 226, 211, 0.97);
     border-color: rgb(44, 44, 44);
-    box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.28);
 }
 
 [data-bs-theme="light"] .nav-progress__level {
@@ -212,6 +212,13 @@ html {
 [data-bs-theme="light"] .nav-progress__link.is-active {
     background: rgba(255, 107, 107, 0.16);
     border-color: var(--accent);
-    color: var(--accent);
+    color: #a82626;
     box-shadow: inset 0 0 0 1px rgba(255, 107, 107, 0.18);
+}
+
+@media not all and (hover: hover) and (pointer: fine) {
+    .nav-progress__link,
+    .nav-progress__external {
+        min-height: 44px;
+    }
 }

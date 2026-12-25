@@ -32,24 +32,24 @@
 
     <nav id="nav-progress" class="nav-progress" aria-label="Navegação do portfolio">
         <div class="nav-progress__frame">
-            <div class="nav-progress__status">
-                <div class="nav-progress__level" aria-hidden="true">
+            <button type="button" class="nav-progress__status" aria-expanded="false" aria-controls="nav-progress-collapse">
+                <span class="nav-progress__level" aria-hidden="true">
                     <span class="nav-progress__level-number">01</span>
-                </div>
-                <div class="nav-progress__copy">
+                </span>
+                <span class="nav-progress__copy">
                     <span class="nav-progress__headline">LVL 01 • HOME</span>
-                    <div class="nav-progress__bar" aria-hidden="true">
+                    <span class="nav-progress__bar" aria-hidden="true">
                         <span class="nav-progress__bar-fill"></span>
-                    </div>
-                </div>
-            </div>
+                    </span>
+                </span>
+            </button>
 
             <div id="nav-progress-collapse" class="collapse nav-progress__collapse">
-                <div class="nav-progress__links" role="list">
-                    <a href="#home" class="nav-progress__link is-active" data-section="home" role="listitem">HOME</a>
-                    <a href="#about" class="nav-progress__link" data-section="about" role="listitem">SOBRE MIM</a>
-                    <a href="#projects" class="nav-progress__link" data-section="projects" role="listitem">PROJETOS</a>
-                    <a href="#skills" class="nav-progress__link" data-section="skills" role="listitem">SKILL TREE</a>
+                <div class="nav-progress__links">
+                    <a href="#home" class="nav-progress__link is-active">HOME</a>
+                    <a href="#about" class="nav-progress__link">SOBRE MIM</a>
+                    <a href="#projects" class="nav-progress__link">PROJETOS</a>
+                    <a href="#skills" class="nav-progress__link">SKILL TREE</a>
                 </div>
                 <a href="https://github.com/juletopi/JCPC_Portfolio" target="_blank" rel="noopener noreferrer" class="nav-progress__external">
                     SOURCE CODE (GITHUB)
