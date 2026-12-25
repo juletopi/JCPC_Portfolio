@@ -1,10 +1,16 @@
 #projects {
-    margin-top: 3rem;
+    margin-top: 1.5rem;
+}
+
+@media (min-width: 1200px) {
+    #projects > .container {
+        max-width: 960px;
+    }
 }
 
 .pixel-card {
     background: transparent;
-    border: 6px solid var(--text-color);
+    border: 4px solid var(--text-color);
     border-radius: 0;
     transition: transform 0.2s;
 }
@@ -14,59 +20,30 @@
 }
 
 .pixel-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 6px 6px 0 var(--accent);
+    transform: translateY(-4px);
+    box-shadow: 4px 4px 0 var(--accent);
 }
 
 .btn-pixel {
+    --bs-btn-hover-color: #111;
+    --bs-btn-hover-bg: var(--accent);
+    --bs-btn-hover-border-color: #fff;
+    --bs-btn-active-color: #111;
+    --bs-btn-active-bg: var(--accent);
+    --bs-btn-active-border-color: #fff;
     background-color: var(--accent);
-    color: #fff;
-    border: 4px solid #fff;
-    box-shadow: 4px 4px 0px #000;
+    color: #111;
+    border: 3px solid #fff;
+    box-shadow: 3px 3px 0px var(--shadow);
     text-transform: uppercase;
     font-weight: bold;
     border-radius: 0;
+    padding: 4px 10px;
 }
 
 .btn-pixel:hover {
     transform: translate(2px, 2px);
-    box-shadow: 2px 2px 0px #000;
-    color: #fff;
+    box-shadow: 1px 1px 0px var(--shadow);
+    color: #111;
 }
 
-.bg-custom-primary {
-    background-color: rgb(var(--bs-primary-rgb));
-    color: white;
-}
-
-.bg-custom-secondary {
-    background-color: #6c757d;
-    color: white;
-}
-
-.bg-custom-success {
-    background-color: rgb(var(--bs-success-rgb));
-    color: black;
-}
-
-.bg-custom-danger {
-    background-color: rgb(var(--bs-danger-rgb));
-    color: white;
-}
-
-.bg-custom-warning {
-    background-color: #ffd43b;
-    color: black;
-}
-
-.bg-custom-info {
-    background-color: #9b4f96;
-    color: white;
-}
-
-.pixel-progress {
-    height: 25px;
-    border: 2px solid var(--text-color);
-    border-radius: 0;
-    background: #333;
-}
