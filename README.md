@@ -7,8 +7,6 @@ https://shields.io
 https://getemoji.com
 -->
 
-<!-- PRESENTATION -->
-
 <div align="center">
   <a href="">
     <img src="https://github.com/user-attachments/assets/a3e6ca25-6035-4a7a-94b9-f35cb9d24a96" alt="JCPC-Logo-pic" width="160px" title="Repositório do meu primeiro portfolio">
@@ -30,8 +28,6 @@ https://getemoji.com
 </div>
 
 ----
-
-<!-- ABOUT THE PAGE -->
 
 ## Sobre
 
@@ -74,10 +70,6 @@ O projeto evoluiu para um portfolio com tema pixel/retro, misturando elementos e
   <h6><a href="#jcpc-portfolio"> Voltar para o início ↺</a></h6>
 </div>
 
-<br>
-
-<!-- LICENSE -->
-
 ## Licença
 
 Este projeto está licenciado sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
@@ -90,8 +82,6 @@ Este projeto está licenciado sob a licença MIT. Veja o arquivo [LICENSE](LICEN
 </div>
 
 <br>
-
-<!-- AUTHOR -->
 
 ## Autor
 
@@ -156,8 +146,6 @@ Este projeto está licenciado sob a licença MIT. Veja o arquivo [LICENSE](LICEN
 </div>
 
 <br>
-
-<!-- THANK YOU, GOODBYE -->
 
 ----
 
