@@ -25,7 +25,8 @@ https://getemoji.com
 <div align="center">
   <a href="#sobre">Sobre</a> &#xa0; • &#xa0;
   <a href="https://github.com/juletopi/JCPC_Portfolio/issues">Issues</a> &#xa0; • &#xa0;
-  <a href="https://github.com/juletopi/JCPC_Portfolio/discussions">Discussions</a>
+  <a href="https://github.com/juletopi/JCPC_Portfolio/discussions">Discussions</a> &#xa0; • &#xa0;
+  <a href="#licença">Licença</a>
 </div>
 
 ----
@@ -68,6 +69,21 @@ O projeto evoluiu para um portfolio com tema pixel/retro, misturando elementos e
 <a href="https://fontstruct.com/fontstructions/show/1254619/stardew_valley">
   <img src="https://img.shields.io/badge/custom_font_(StardewValley)-4285F4?style=for-the-badge&logo=textpattern&logoColor=white" alt="StardewValley-badge" style="max-width: 100%;">
 </a>
+
+<div align="left">
+  <h6><a href="#jcpc-portfolio"> Voltar para o início ↺</a></h6>
+</div>
+
+<br>
+
+<!-- LICENSE -->
+
+## Licença
+
+Este projeto está licenciado sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+> [!NOTE]
+> A licença vale para o código. As imagens e fontes no estilo do Stardew Valley pertencem à ConcernedApe e aos seus autores.
 
 <div align="left">
   <h6><a href="#jcpc-portfolio"> Voltar para o início ↺</a></h6>
