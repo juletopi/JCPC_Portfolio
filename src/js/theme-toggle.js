@@ -2,18 +2,15 @@ $(document).ready(function() {
     const themeToggleBtn = $('#theme-toggle-btn');
     const html = $('html');
 
-    if (localStorage.getItem('theme') === 'light') {
-        html.attr('data-bs-theme', 'light');
+    function setTheme(theme) {
+        html.attr('data-bs-theme', theme);
+        themeToggleBtn.find('.pixel-tooltip').text('Tema: ' + (theme === 'light' ? 'claro' : 'escuro'));
+        localStorage.setItem('theme', theme);
     }
 
+    setTheme(localStorage.getItem('theme') === 'light' ? 'light' : 'dark');
+
     themeToggleBtn.on('click', function() {
-        const currentTheme = html.attr('data-bs-theme');
-        if (currentTheme === 'dark') {
-            html.attr('data-bs-theme', 'light');
-            localStorage.setItem('theme', 'light');
-        } else {
-            html.attr('data-bs-theme', 'dark');
-            localStorage.setItem('theme', 'dark');
-        }
+        setTheme(html.attr('data-bs-theme') === 'dark' ? 'light' : 'dark');
     });
 });

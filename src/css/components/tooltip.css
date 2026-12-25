@@ -1,0 +1,44 @@
+.pixel-tooltip {
+    position: absolute;
+    bottom: calc(100% + 18px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    background-color: var(--tooltip-bg);
+    border: 1px solid var(--text-color);
+    padding: 3px 6px;
+    color: var(--text-color);
+    font-size: 0.875rem;
+    line-height: 1.5;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.15s;
+    pointer-events: none;
+    z-index: 1000;
+}
+
+.pixel-tooltip--end {
+    left: auto;
+    right: -3px;
+    transform: none;
+    transition: opacity 0.15s, transform 0.3s;
+}
+
+.pixel-tooltip--below {
+    bottom: auto;
+    top: calc(100% + 18px);
+}
+
+:hover > .pixel-tooltip--end {
+    transform: translate(-2px, -2px);
+}
+
+:is(:focus-visible, .is-open) > .pixel-tooltip {
+    opacity: 1;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    :hover > .pixel-tooltip {
+        opacity: 1;
+    }
+}

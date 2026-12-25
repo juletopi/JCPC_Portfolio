@@ -14,6 +14,6 @@ $(document).ready(function() {
     updateVisibility();
 
     btn.on('click', function() {
-        $('html, body').animate({ scrollTop: 0 }, 450);
+        $(window).scrollTop(0);
     });
 });
