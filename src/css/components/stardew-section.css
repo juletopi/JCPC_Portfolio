@@ -1,4 +1,5 @@
 #about {
+    --focus-color: var(--stardew-selection);
     position: relative;
     overflow: hidden;
     cursor: url('../../images/stardew_valley/cursor.webp'), auto;
@@ -6,8 +7,8 @@
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center bottom;
-    padding-top: 6rem;
-    padding-bottom: 6rem;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
     min-height: 80vh;
 }
 
@@ -18,7 +19,7 @@
 #about > .container {
     position: relative;
     z-index: 1;
-    max-width: min(1400px, calc(100% - 2rem));
+    max-width: min(1000px, calc(100% - 2rem));
 }
 
 html[data-bs-theme="light"] #about {

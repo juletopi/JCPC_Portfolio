@@ -99,7 +99,7 @@
         </div>
     </header>
 
-    <section id="about" class="py-5 section-pixel">
+    <section id="about">
         <div class="stardew-clouds" aria-hidden="true">
             <div class="clouds"><img src="src/images/stardew_valley/clouds.webp" alt="movingClouds"></div>
             <div class="clouds"><img src="src/images/stardew_valley/clouds.webp" alt="movingClouds"></div>
@@ -107,7 +107,104 @@
             <div class="clouds"><img src="src/images/stardew_valley/clouds.webp" alt="movingClouds"></div>
         </div>
         <div class="container">
-            <div id="stardew-dialogue-root"></div>
+            <div id="stardew-dialogue-root">
+                <div class="stardew-menu">
+                    <div class="dialogue-tabs-container" role="tablist" aria-label="Sobre mim">
+                        <button type="button" role="tab" aria-selected="true" aria-controls="tab-sobre-mim" class="btn dialogue-tab dialogue-tab--active" data-tooltip="Sobre mim" data-tab="sobre-mim" aria-label="Sobre mim">
+                            <img src="src/images/stardew_valley/avatar.svg" class="dialogue-tab-img" alt="">
+                        </button>
+                        <button type="button" role="tab" aria-selected="false" aria-controls="tab-interesses" class="btn dialogue-tab" data-tooltip="Interesses" data-tab="interesses" aria-label="Interesses">
+                            <img src="src/images/stardew_valley/heart.svg" class="dialogue-tab-img" alt="">
+                        </button>
+                        <button type="button" role="tab" aria-selected="false" aria-controls="tab-contato" class="btn dialogue-tab" data-tooltip="Entre em contato" data-tab="contato" aria-label="Entre em contato">
+                            <img src="src/images/stardew_valley/map.svg" class="dialogue-tab-img" alt="">
+                        </button>
+                        <button type="button" role="tab" aria-selected="false" aria-controls="tab-spotify" class="btn dialogue-tab" data-tooltip="Escutando no Spotify" data-tab="spotify" aria-label="Escutando no Spotify">
+                            <img src="src/images/stardew_valley/spotify.svg" class="dialogue-tab-img" alt="">
+                        </button>
+                    </div>
+                    <div class="dialogue-content-box bg-pixel-card mt-0 mx-2">
+                        <div id="tab-sobre-mim" role="tabpanel" aria-label="Sobre mim" class="dialogue-panel row align-items-center">
+                            <div class="col-md-4 text-center mb-4 mb-md-0">
+                                <img src="src/images/stardew_valley/portrait_juletopi.png" class="img-fluid portrait-npc" alt="Julio Cezar">
+                            </div>
+                            <div class="col-md-8">
+                                <h2>Sobre mim</h2>
+                                <p class="lead pixel-text">
+                                    Heya folks! Sou Julio Cezar (Juletopi). Desenvolvedor Full-Stack e estudante do IFRO.<br>
+                                    Trabalho criando robôs de webscraping com Python, desenvolvendo sites com PHP Laravel e criando apps com React.
+                                </p>
+                                <p class="pixel-text">
+                                    No meu tempo livre, você provavelmente vai me encontrar estudando, ouvindo rock,<br>
+                                    assistindo anime, jogando na Steam ou lendo mangás.
+                                </p>
+                                <div class="status-bar mt-3">
+                                    <span class="badge">LVL 22</span>
+                                    <span class="badge">CLASS: &nbsp; FULL-STACK DEVELOPER</span>
+                                    <span class="badge">HP: 130% &nbsp; (BOOSTED BY COFFEE)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="tab-interesses" role="tabpanel" aria-label="Interesses" class="dialogue-panel row align-items-center" style="display:none">
+                            <div class="col-12">
+                                <h2>Interesses</h2>
+                                <p class="lead pixel-text">Coisas que fazem meu coração de dev feliz fora do código:</p>
+                                <p class="pixel-text">
+                                    🎸 &nbsp; Rock, Clássicas e Eletrônicas — escutando playlists grandonas no Spotify.<br>
+                                    📺 &nbsp; Anime e Mangá — sempre re-assistindo animes que gosto e lendo alguns mangás nichados.<br>
+                                    🎮 &nbsp; Games — Steam é meu segundo lar e Minecraft é onde gasto minha criatividade construindo.<br>
+                                    💬 &nbsp; Pergunte-me algo sobre desenvolvimento web, webscraping, Python, PHP Laravel, C# .NET.
+                                </p>
+                            </div>
+                        </div>
+                        <div id="tab-contato" role="tabpanel" aria-label="Entre em contato" class="dialogue-panel row align-items-center" style="display:none">
+                            <div class="col-12">
+                                <h2>Entre em contato</h2>
+                                <p class="lead pixel-text">Quer conversar, colaborar ou só dizer oi?</p>
+                                <p class="pixel-text">
+                                    Estou sempre aberto a novas oportunidades,<br>
+                                    projetos legais e boas conversas!
+                                </p>
+                                <div class="status-bar mt-3">
+                                    <a href="mailto:juliocezarpvh@hotmail.com" class="badge">E-MAIL</a>
+                                    <a href="https://drive.google.com/file/d/1THQR00rKoWSEYq791lWNNcRTMj6LGJB5/view" target="_blank" rel="noopener" class="badge">CURRÍCULO</a>
+                                    <a href="https://www.linkedin.com/in/julio-cezar-pereira-camargo/" target="_blank" rel="noopener" class="badge">LINKEDIN</a>
+                                    <a href="https://github.com/juletopi" target="_blank" rel="noopener" class="badge">GITHUB</a>
+                                    <a href="https://www.instagram.com/juletopi/" target="_blank" rel="noopener" class="badge">INSTAGRAM</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="tab-spotify" role="tabpanel" aria-label="Escutando no Spotify" class="dialogue-panel row align-items-center" style="display:none">
+                            <div class="col-12">
+                                <div class="stardew-spotify-player">
+                                    <img
+                                        class="stardew-dancing-npc"
+                                        src="src/images/stardew_valley/dancing_abigail.webp"
+                                        alt="Abigail dançando"
+                                        loading="lazy"
+                                    />
+                                    <a href="https://open.spotify.com/user/7qje4cjhxymamlcmxzo749qvo"
+                                       target="_blank" rel="noopener noreferrer"
+                                       class="stardew-spotify-link">
+                                        <img
+                                            class="stardew-spotify-widget-img"
+                                            src="https://music-player-widget-ten.vercel.app/api/spotify/?theme=stardew&amp;show_status=true"
+                                            alt="Player Spotify de Juletopi"
+                                            loading="lazy"
+                                        />
+                                    </a>
+                                    <img
+                                        class="stardew-dancing-npc"
+                                        src="src/images/stardew_valley/dancing_emily.webp"
+                                        alt="Emily dançando"
+                                        loading="lazy"
+                                    />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
