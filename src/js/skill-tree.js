@@ -5,7 +5,6 @@ $(document).ready(function() {
             title: "FRONT-END",
             id: "branch-frontend",
             colorClass: "text-danger",
-            barColor: "rgb(241, 70, 104)",
             rows: [
                 [
                     { name: "HTML5", icon: "devicon-html5-plain", desc: "Estruturação & semântica" },
@@ -25,7 +24,6 @@ $(document).ready(function() {
             title: "BACK-END",
             id: "branch-backend",
             colorClass: "text-success",
-            barColor: "rgb(72, 199, 116)",
             rows: [
                 [
                     { name: "Node.js", icon: "devicon-nodejs-plain", desc: "Runtime JavaScript" },
@@ -51,7 +49,6 @@ $(document).ready(function() {
             title: "TOOLS & DEVOPS",
             id: "branch-tools",
             colorClass: "text-primary",
-            barColor: "rgb(121, 87, 213)",
             rows: [
                 [
                     { name: "VS Code", icon: "devicon-vscode-plain", desc: "Editor de código principal" },
@@ -91,14 +88,13 @@ $(document).ready(function() {
 
             row.forEach(function(skill) {
                 branchHtml += `
-                    <div class="skill-node">
-                        <i class="${skill.icon}"></i>
-                        
-                        <div class="skill-tooltip">
-                            <span class="tooltip-title" style="color: ${branch.barColor}">${skill.name}</span>
+                    <button type="button" class="skill-node">
+                        <i class="${skill.icon}" aria-hidden="true"></i>
+                        <span class="pixel-tooltip skill-tooltip">
+                            <span class="tooltip-title ${branch.colorClass}">${skill.name}</span>
                             <span class="tooltip-level">${skill.desc}</span>
-                        </div>
-                    </div>
+                        </span>
+                    </button>
                 `;
             });
 
@@ -111,5 +107,25 @@ $(document).ready(function() {
         `;
 
         treeRoot.append(branchHtml);
+    });
+
+    const nodes = $('.skill-node');
+    const hasMouse = window.matchMedia('(hover: hover) and (pointer: fine)');
+
+    nodes.on('mouseenter', function() {
+        if (hasMouse.matches) $(this).addClass('is-open');
+    });
+
+    nodes.on('mouseleave blur', function() {
+        $(this).removeClass('is-open');
+    });
+
+    nodes.on('click', function() {
+        if (!hasMouse.matches) $(this).toggleClass('is-open');
+    });
+
+    // No iOS, tocar fora não tira o foco do botão
+    $(document).on('pointerdown', function(e) {
+        nodes.not($(e.target).closest(nodes)).removeClass('is-open');
     });
 });
