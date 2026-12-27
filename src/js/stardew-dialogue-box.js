@@ -7,11 +7,14 @@ $(document).ready(function() {
         tab.addClass('dialogue-tab--active').attr({ 'aria-selected': true, tabindex: 0 });
         $('.dialogue-panel').hide();
         $('#tab-' + tab.data('tab')).show();
-        localStorage.setItem(STORAGE_KEY, tab.data('tab'));
+        try { localStorage.setItem(STORAGE_KEY, tab.data('tab')); } catch {}
     }
 
+    let savedName;
+    try { savedName = localStorage.getItem(STORAGE_KEY); } catch {}
+
     const savedTab = tabs.filter(function() {
-        return $(this).data('tab') === localStorage.getItem(STORAGE_KEY);
+        return $(this).data('tab') === savedName;
     });
     setActiveTab(savedTab.length ? savedTab : tabs.first());
 

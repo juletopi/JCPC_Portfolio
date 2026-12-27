@@ -5,10 +5,10 @@ $(document).ready(function() {
     function setTheme(theme) {
         html.attr('data-bs-theme', theme);
         themeToggleBtn.find('.pixel-tooltip').text('Tema: ' + (theme === 'light' ? 'claro' : 'escuro'));
-        localStorage.setItem('theme', theme);
+        try { localStorage.setItem('theme', theme); } catch {}
     }
 
-    setTheme(localStorage.getItem('theme') === 'light' ? 'light' : 'dark');
+    setTheme(html.attr('data-bs-theme'));
 
     themeToggleBtn.on('click', function() {
         setTheme(html.attr('data-bs-theme') === 'dark' ? 'light' : 'dark');
