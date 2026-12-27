@@ -11,6 +11,22 @@
     margin-bottom: 9px;
 }
 
+.footer-contact {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.footer-contact a {
+    padding: 10px 11px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.footer-contact a:hover {
+    color: #fff;
+}
+
 .personal-social-icons {
     display: flex;
     justify-content: center;
