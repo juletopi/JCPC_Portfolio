@@ -16,6 +16,7 @@
 }
 
 .pixel-card .card-img-top {
+    aspect-ratio: 16 / 9;
     border-radius: 0;
 }
 
